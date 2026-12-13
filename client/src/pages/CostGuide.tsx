@@ -184,7 +184,7 @@ const CostGuide = () => (
             <Price>S$198<small>/ month</small></Price>
             <Tagline>Your website, looked after and improved every month.</Tagline>
             <Offer>
-              <strong>Founding offer, first 10 clients only:</strong> <Highlight>the build is free</Highlight> and the first 3 months are
+              <strong>Free website offer, next 3 clients only:</strong> <Highlight>the build is free</Highlight> and the first 3 months are
               S$0. After that, just S$25/month for hosting, or host it yourself.
             </Offer>
             <List>
@@ -222,7 +222,7 @@ const CostGuide = () => (
             <P>A custom website with every page your business needs (usually 5 to 10, agreed in your quote), WhatsApp, bookings and your Google Business Profile set up, plus 3 months of free hosting and edits.</P>
             <H3>What does the Monthly plan include?</H3>
             <P>The same website, plus hosting, unlimited edits, a monthly progress report and the 5% guarantee. You can cancel anytime.</P>
-            <H3>What happens after the 3 free months on the founding offer?</H3>
+            <H3>What happens after the 3 free months on the free website offer?</H3>
             <P>You pay S$25/month for hosting, or host it yourself. Nothing else is charged unless you ask for extra work.</P>
             <H3>Why don&apos;t you charge by the number of pages?</H3>
             <P>
@@ -248,7 +248,7 @@ const CostGuide = () => (
 
         <PageCta
           title="Get your website started"
-          text="Tell us what you need and we'll reply within 1 day. Our first 10 clients get the build for free."
+          text="Tell us what you need and we'll reply within 1 day. Our next 3 clients get the build for free."
         />
       </ArticleInner>
     </ArticlePage>

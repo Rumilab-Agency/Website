@@ -94,7 +94,7 @@ const Pricing = () => {
               <OldPrice aria-label="Usually $198">$198</OldPrice>$0
               <PackageHostingNote> / month for 3 months</PackageHostingNote>
             </PackagePricing>
-            <PriceTerms>Then $25/month for hosting, or host it yourself. Cancel anytime. Only for our first 10 clients.</PriceTerms>
+            <PriceTerms>Then $25/month for hosting, or host it yourself. Cancel anytime. Only for our next 3 clients.</PriceTerms>
             {/* Gold foil sheen drifting over the card on its own (no tilt, no hover) */}
             {showFoil && <Suspense fallback={null}><HoloFoil intensity={0.6} glare={0.5} /></Suspense>}
           </PopularPackageCard>

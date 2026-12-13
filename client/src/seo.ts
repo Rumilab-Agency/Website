@@ -24,13 +24,13 @@ export const PAGES = {
     path: '/portfolio',
     title: 'Web Design Portfolio | RumiLab Singapore',
     description:
-      'Websites RumiLab has designed and built for Maythematics, Trungram Gyalwa Foundation and Wealthous Solutions, from Education to B2B Companies.',
+      'Websites RumiLab has designed and built, from tuition centres and non-profits to B2B suppliers and a portfolio builder for tech students.',
   },
   contact: {
     path: '/contact',
     title: 'Apply for a Free Website | RumiLab',
     description:
-      "Apply for a free custom website for your Singapore business. It takes about a minute, and we reply within 1 day. Open to our first 10 clients.",
+      "Apply for a free custom website for your Singapore business. It takes about a minute, and we reply within 1 day. Open to our next 3 clients only.",
   },
   cost: {
     path: '/pricing',

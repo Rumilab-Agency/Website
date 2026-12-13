@@ -19,12 +19,12 @@ const FAQS: Faq[] = [
   },
   {
     q: 'How much does a website cost?',
-    a: 'A custom website with every page your business needs is S$4,000 one-time, or you can choose our Monthly plan. For our first 10 clients, the build is free and the first 3 months cost nothing; after that it is S$25/month for hosting.',
+    a: 'A custom website with every page your business needs is S$4,000 one-time, or you can choose our Monthly plan. For our next 3 clients, the build is free and the first 3 months cost nothing; after that it is S$25/month for hosting.',
     link: { to: '/pricing', label: 'See all our prices' },
   },
   {
     q: "What's the catch with the free website offer?",
-    a: "There isn't a hidden one. We're building free websites for our first 10 clients to prove our work brings in customers. In return we ask for an honest review and permission to show your site as a case study. After 3 free months, hosting is S$25/month, or you can host it yourself.",
+    a: "There isn't a hidden one. We're building free websites for our next 3 clients to prove our work brings in customers. In return we ask for an honest review and permission to show your site as a case study. After 3 free months, hosting is S$25/month, or you can host it yourself.",
   },
   {
     q: 'Can I cancel anytime?',

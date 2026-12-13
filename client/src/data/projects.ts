@@ -18,20 +18,20 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    slug: 'wealthous',
-    client: 'Wealthous Solutions',
-    category: 'B2B supplies',
+    slug: 'maythematics',
+    client: 'Maythematics',
+    category: 'Education · Tuition',
     summary:
-      'Office and restaurant supplies for procurement teams. The site turns a product catalogue into a quote request in a few taps.',
+      'Primary, secondary and JC maths tuition in Singapore. The site helps parents choose a programme and get in touch.',
     built: [
-      'Searchable catalogue of office and restaurant supplies',
-      'A quote list visitors build as they browse',
-      'Step-by-step quote request form',
+      'Programme pages for every level',
+      'The SHINE teaching approach, testimonials and Google reviews',
+      'WhatsApp enquiries from every page',
     ],
-    url: 'https://wealthous-site.vercel.app/',
-    displayUrl: 'wealthous-site.vercel.app',
-    desktop: '/portfolio/wealthous-desktop.webp',
-    mobile: '/portfolio/wealthous-mobile.webp',
+    url: 'https://www.maythematics.com/',
+    displayUrl: 'maythematics.com',
+    desktop: '/portfolio/maythematics-desktop.webp',
+    mobile: '/portfolio/maythematics-mobile.webp',
   },
   {
     slug: 'trungram',
@@ -50,19 +50,35 @@ export const PROJECTS: Project[] = [
     mobile: '/portfolio/trungram-mobile.webp',
   },
   {
-    slug: 'maythematics',
-    client: 'Maythematics',
-    category: 'Education · Tuition',
+    slug: 'wealthous',
+    client: 'Wealthous Solutions',
+    category: 'B2B supplies',
     summary:
-      'Primary, secondary and JC maths tuition in Singapore. The site helps parents choose a programme and get in touch.',
+      'Office and restaurant supplies for procurement teams. The site turns a product catalogue into a quote request in a few taps.',
     built: [
-      'Programme pages for every level',
-      'The SHINE teaching approach, testimonials and Google reviews',
-      'WhatsApp enquiries from every page',
+      'Searchable catalogue of office and restaurant supplies',
+      'A quote list visitors build as they browse',
+      'Step-by-step quote request form',
     ],
-    url: 'https://www.maythematics.com/',
-    displayUrl: 'maythematics.com',
-    desktop: '/portfolio/maythematics-desktop.webp',
-    mobile: '/portfolio/maythematics-mobile.webp',
+    url: 'https://wealthous-site.vercel.app/',
+    displayUrl: 'wealthous-site.vercel.app',
+    desktop: '/portfolio/wealthous-desktop.webp',
+    mobile: '/portfolio/wealthous-mobile.webp',
+  },
+  {
+    slug: 'binarytree',
+    client: 'Binarytree',
+    category: 'Product · Tech careers',
+    summary:
+      'A portfolio builder for tech students. It turns a GitHub profile into a polished, recruiter-ready portfolio and resume in minutes.',
+    built: [
+      'GitHub import that drafts a project card from each README',
+      'A personal portfolio link and a one-page resume from the same content',
+      'Resume versions for different roles, and credit for group projects',
+    ],
+    url: 'https://www.binarytree.me/',
+    displayUrl: 'binarytree.me',
+    desktop: '/portfolio/binarytree-desktop.webp',
+    mobile: '/portfolio/binarytree-mobile.webp',
   },
 ];

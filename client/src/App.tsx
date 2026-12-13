@@ -7,6 +7,7 @@ import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 
 import FloatingCTA from './components/FloatingCTA/FloatingCTA';
+import OfferPopup from './components/OfferPopup/OfferPopup';
 
 // The Work and Contact pages (and the Galaxy effect) load only when visited
 const Portfolio = lazy(() => import('./pages/Portfolio'));
@@ -46,6 +47,7 @@ export function AppRoutes() {
     <>
       <ScrollToTop />
       <FloatingCTA />
+      <OfferPopup />
       <Suspense fallback={null}>
         <Routes>
           <Route path="/" element={<Landing />} />

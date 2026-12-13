@@ -23,9 +23,13 @@ export function startReveal(): () => void {
     { rootMargin: `0px 0px -${OFFSET}px 0px` },
   );
 
+  // Kept per call, not marked on the elements, so a restart (React's dev mode
+  // runs effects twice) watches everything again instead of skipping it all
+  const watched = new WeakSet<Element>();
   const watch = (onLoad: boolean) => {
-    document.querySelectorAll('[data-aos]:not([data-aos-watched])').forEach((el) => {
-      el.setAttribute('data-aos-watched', '');
+    document.querySelectorAll('[data-aos]').forEach((el) => {
+      if (watched.has(el)) return;
+      watched.add(el);
       if (onLoad && el.getBoundingClientRect().top < window.innerHeight - OFFSET) show(el);
       else observer.observe(el);
     });
